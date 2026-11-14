@@ -1,7 +1,7 @@
 # Proyecto modulo 4
 Este es el repositorio para el proyecto 4 de la clase de fundamentos de programación, consta de 1 programa en lenguaje python , un video explicativo y sus respectivas evidencias de compilacion.
 
-## [**Alumnos**](proyectoU4)
+## [**Alumnos**](proyecto4)
 
 Este denominado por mi problema numero 1 consta de un programa para nutrir la necesidad de calcular si un año es bisiesto o si no lo es, utiliza condiciones y operadores logicos para la condicion de si el numero es divisible entre 4 y 100 o entre 400
 
@@ -9,6 +9,8 @@ Este denominado por mi problema numero 1 consta de un programa para nutrir la ne
 Aqui hay un video donde muestro y explico a grandes rasgos que hice y por que lo hice bajo estos metodos, agradezco la atencion y adjunto el enlace en la parte posterior:
 
 [Video explicacion](https://youtu.be/WYyZWtFmnN0)
+
+[Evidencias de compilacion](evidencias(TODO))
 
 ## Datos
 **Autor:** Daza Jiménez Jorge Alejandro de Matricula 26491013 A Viernes 13 de Noviembre de 2026
