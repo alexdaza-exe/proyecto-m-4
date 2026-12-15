@@ -8,7 +8,7 @@ Este denominado por mi problema numero 1 consta de un programa para nutrir la ne
 ## video demostrativo
 Aqui hay un video donde muestro y explico a grandes rasgos que hice y por que lo hice bajo estos metodos, agradezco la atencion y adjunto el enlace en la parte posterior:
 
-[Video explicacion](https://youtu.be/WYyZWtFmnN0)
+[Video explicacion](https://youtu.be/qpk2rO6XHDM)
 
 [Evidencias de compilacion](evidencias(TODO))
 
